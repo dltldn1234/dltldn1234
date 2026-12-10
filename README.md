@@ -82,11 +82,11 @@ TOOLING           Git / GitHub / VS Code / Firebase / Python
 
 <table>
 <tr><td colspan="3"><sub>SYS.ACTIVITY.LOG // LIVE FEED</sub></td></tr>
-<tr><td width="96"><code>⌁ PULL</code></td><td><a href="https://github.com/team-nativeLab/Eum-ShoppingMall-iOS"><strong>team-nativeLab/Eum-ShoppingMall-iOS</strong></a><br/><sub>Pull request</sub></td><td align="right"><sub>1h ago</sub></td></tr>
-<tr><td width="96"><code>! ISSUE</code></td><td><a href="https://github.com/team-nativeLab/Eum-ShoppingMall-iOS/issues/326"><strong>team-nativeLab/Eum-ShoppingMall-iOS</strong></a><br/><sub>CLOSED · fix: 홈 상품 빈 상태 처리와 고객센터 정보(/company) 연결</sub></td><td align="right"><sub>1h ago</sub></td></tr>
-<tr><td width="96"><code>⌁ PULL</code></td><td><a href="https://github.com/team-nativeLab/Eum-ShoppingMall-iOS"><strong>team-nativeLab/Eum-ShoppingMall-iOS</strong></a><br/><sub>Pull request</sub></td><td align="right"><sub>2h ago</sub></td></tr>
-<tr><td width="96"><code>! ISSUE</code></td><td><a href="https://github.com/team-nativeLab/Eum-ShoppingMall-iOS/issues/326"><strong>team-nativeLab/Eum-ShoppingMall-iOS</strong></a><br/><sub>OPENED · fix: 홈 상품 빈 상태 처리와 고객센터 정보(/company) 연결</sub></td><td align="right"><sub>2h ago</sub></td></tr>
-<tr><td width="96"><code>↗ PUSH</code></td><td><a href="https://github.com/team-nativeLab/heatguard-iOS"><strong>team-nativeLab/heatguard-iOS</strong></a><br/><sub>Pushed commits</sub></td><td align="right"><sub>2d ago</sub></td></tr>
+<tr><td width="96"><code>⌁ PULL</code></td><td><a href="https://github.com/reflua/Reflua-iOS-v1"><strong>reflua/Reflua-iOS-v1</strong></a><br/><sub>Pull request</sub></td><td align="right"><sub>1m ago</sub></td></tr>
+<tr><td width="96"><code>! ISSUE</code></td><td><a href="https://github.com/reflua/Reflua-iOS-v1/issues/70"><strong>reflua/Reflua-iOS-v1</strong></a><br/><sub>CLOSED · [design] 앱 화면 이동 흐름 퍼블리싱</sub></td><td align="right"><sub>1m ago</sub></td></tr>
+<tr><td width="96"><code>⌁ PULL</code></td><td><a href="https://github.com/reflua/Reflua-iOS-v1"><strong>reflua/Reflua-iOS-v1</strong></a><br/><sub>Pull request</sub></td><td align="right"><sub>1m ago</sub></td></tr>
+<tr><td width="96"><code>! ISSUE</code></td><td><a href="https://github.com/reflua/Reflua-iOS-v1/issues/70"><strong>reflua/Reflua-iOS-v1</strong></a><br/><sub>OPENED · [design] 앱 화면 이동 흐름 퍼블리싱</sub></td><td align="right"><sub>1m ago</sub></td></tr>
+<tr><td width="96"><code>⌁ PULL</code></td><td><a href="https://github.com/reflua/Reflua-iOS-v1"><strong>reflua/Reflua-iOS-v1</strong></a><br/><sub>Pull request</sub></td><td align="right"><sub>5m ago</sub></td></tr>
 </table>
 
 <!-- ACTIVITY:END -->
