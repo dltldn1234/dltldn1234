@@ -82,9 +82,9 @@ TOOLING           Git / GitHub / VS Code / Firebase / Python
 
 <table>
 <tr><td colspan="3"><sub>SYS.ACTIVITY.LOG // LIVE FEED</sub></td></tr>
-<tr><td width="96"><code>↗ PUSH</code></td><td><a href="https://github.com/dltldn1234/Snow-World"><strong>dltldn1234/Snow-World</strong></a><br/><sub>Pushed commits</sub></td><td align="right"><sub>5d ago</sub></td></tr>
-<tr><td width="96"><code>⌇ BRANCH</code></td><td><a href="https://github.com/dltldn1234/Snow-World"><strong>dltldn1234/Snow-World</strong></a><br/><sub>BRANCH · feature/snowball-size</sub></td><td align="right"><sub>5d ago</sub></td></tr>
-<tr><td width="96"><code>⌇ BRANCH</code></td><td><a href="https://github.com/dltldn1234/Snow-World"><strong>dltldn1234/Snow-World</strong></a><br/><sub>BRANCH · feature/giant-snowman</sub></td><td align="right"><sub>5d ago</sub></td></tr>
+<tr><td width="96"><code>↗ PUSH</code></td><td><a href="https://github.com/dltldn1234/Snow-World"><strong>dltldn1234/Snow-World</strong></a><br/><sub>Pushed commits</sub></td><td align="right"><sub>6d ago</sub></td></tr>
+<tr><td width="96"><code>⌇ BRANCH</code></td><td><a href="https://github.com/dltldn1234/Snow-World"><strong>dltldn1234/Snow-World</strong></a><br/><sub>BRANCH · feature/snowball-size</sub></td><td align="right"><sub>6d ago</sub></td></tr>
+<tr><td width="96"><code>⌇ BRANCH</code></td><td><a href="https://github.com/dltldn1234/Snow-World"><strong>dltldn1234/Snow-World</strong></a><br/><sub>BRANCH · feature/giant-snowman</sub></td><td align="right"><sub>6d ago</sub></td></tr>
 <tr><td width="96"><code>↗ PUSH</code></td><td><a href="https://github.com/dltldn1234/Snow-World"><strong>dltldn1234/Snow-World</strong></a><br/><sub>Pushed commits</sub></td><td align="right"><sub>6d ago</sub></td></tr>
 <tr><td width="96"><code>↗ PUSH</code></td><td><a href="https://github.com/dltldn1234/Snow-World"><strong>dltldn1234/Snow-World</strong></a><br/><sub>Pushed commits</sub></td><td align="right"><sub>6d ago</sub></td></tr>
 </table>
