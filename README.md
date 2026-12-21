@@ -82,11 +82,11 @@ TOOLING           Git / GitHub / VS Code / Firebase / Python
 
 <table>
 <tr><td colspan="3"><sub>SYS.ACTIVITY.LOG // LIVE FEED</sub></td></tr>
-<tr><td width="96"><code>⌁ PULL</code></td><td><a href="https://github.com/team-native/Book-on-iOS-v1"><strong>team-native/Book-on-iOS-v1</strong></a><br/><sub>Pull request</sub></td><td align="right"><sub>26m ago</sub></td></tr>
-<tr><td width="96"><code>! ISSUE</code></td><td><a href="https://github.com/team-native/Book-on-iOS-v1/issues/253"><strong>team-native/Book-on-iOS-v1</strong></a><br/><sub>LABELED · feat: 독서마라톤 WebView 제거 및 계정 로그인 연동 전환</sub></td><td align="right"><sub>27m ago</sub></td></tr>
-<tr><td width="96"><code>! ISSUE</code></td><td><a href="https://github.com/team-native/Book-on-iOS-v1/issues/253"><strong>team-native/Book-on-iOS-v1</strong></a><br/><sub>OPENED · feat: 독서마라톤 WebView 제거 및 계정 로그인 연동 전환</sub></td><td align="right"><sub>27m ago</sub></td></tr>
-<tr><td width="96"><code>⌁ PULL</code></td><td><a href="https://github.com/team-native/Book-on-iOS-v1"><strong>team-native/Book-on-iOS-v1</strong></a><br/><sub>Pull request</sub></td><td align="right"><sub>34m ago</sub></td></tr>
-<tr><td width="96"><code>! ISSUE</code></td><td><a href="https://github.com/team-native/Book-on-iOS-v1/issues/250"><strong>team-native/Book-on-iOS-v1</strong></a><br/><sub>CLOSED · chore: iOS 홈 및 도서 검색 로딩 성능 최적화</sub></td><td align="right"><sub>34m ago</sub></td></tr>
+<tr><td width="96"><code>⌁ PULL</code></td><td><a href="https://github.com/team-native/Book-on-iOS-v1"><strong>team-native/Book-on-iOS-v1</strong></a><br/><sub>Pull request</sub></td><td align="right"><sub>9h ago</sub></td></tr>
+<tr><td width="96"><code>! ISSUE</code></td><td><a href="https://github.com/team-native/Book-on-iOS-v1/issues/253"><strong>team-native/Book-on-iOS-v1</strong></a><br/><sub>CLOSED · feat: 독서마라톤 WebView 제거 및 계정 로그인 연동 전환</sub></td><td align="right"><sub>9h ago</sub></td></tr>
+<tr><td width="96"><code>⌁ PULL</code></td><td><a href="https://github.com/team-native/Book-on-iOS-v1"><strong>team-native/Book-on-iOS-v1</strong></a><br/><sub>Pull request</sub></td><td align="right"><sub>10h ago</sub></td></tr>
+<tr><td width="96"><code>! ISSUE</code></td><td><a href="https://github.com/team-native/Book-on-iOS-v1/issues/253"><strong>team-native/Book-on-iOS-v1</strong></a><br/><sub>LABELED · feat: 독서마라톤 WebView 제거 및 계정 로그인 연동 전환</sub></td><td align="right"><sub>10h ago</sub></td></tr>
+<tr><td width="96"><code>! ISSUE</code></td><td><a href="https://github.com/team-native/Book-on-iOS-v1/issues/253"><strong>team-native/Book-on-iOS-v1</strong></a><br/><sub>OPENED · feat: 독서마라톤 WebView 제거 및 계정 로그인 연동 전환</sub></td><td align="right"><sub>10h ago</sub></td></tr>
 </table>
 
 <!-- ACTIVITY:END -->
